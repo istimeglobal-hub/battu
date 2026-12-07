@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Noto Serif', Georgia, serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF7F2;
+    color: #1C1917;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-rendering: optimizeLegibility;
+  }
+
+  .font-seal {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* Custom scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 3D Coin Tossing Animations - Khóa cứng kích thước (Zero Scale Change), lộn 3D tự nhiên */
+@keyframes coinToss1 {
+  0% {
+    transform: translateY(0) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  20% {
+    transform: translateY(-26px) rotateX(360deg) rotateY(180deg) rotateZ(-8deg);
+  }
+  45% {
+    transform: translateY(-34px) rotateX(720deg) rotateY(360deg) rotateZ(-12deg);
+  }
+  70% {
+    transform: translateY(-12px) rotateX(1080deg) rotateY(540deg) rotateZ(-6deg);
+  }
+  88% {
+    transform: translateY(-3px) rotateX(1260deg) rotateY(630deg) rotateZ(-2deg);
+  }
+  100% {
+    transform: translateY(0) rotateX(1440deg) rotateY(720deg) rotateZ(0deg);
+  }
+}
+
+@keyframes coinToss2 {
+  0% {
+    transform: translateY(0) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  20% {
+    transform: translateY(-30px) rotateX(450deg) rotateY(120deg) rotateZ(8deg);
+  }
+  45% {
+    transform: translateY(-38px) rotateX(900deg) rotateY(240deg) rotateZ(14deg);
+  }
+  70% {
+    transform: translateY(-14px) rotateX(1260deg) rotateY(300deg) rotateZ(6deg);
+  }
+  88% {
+    transform: translateY(-3px) rotateX(1400deg) rotateY(340deg) rotateZ(2deg);
+  }
+  100% {
+    transform: translateY(0) rotateX(1440deg) rotateY(360deg) rotateZ(0deg);
+  }
+}
+
+@keyframes coinToss3 {
+  0% {
+    transform: translateY(0) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+  }
+  20% {
+    transform: translateY(-24px) rotateX(360deg) rotateY(-180deg) rotateZ(10deg);
+  }
+  45% {
+    transform: translateY(-32px) rotateX(720deg) rotateY(-360deg) rotateZ(15deg);
+  }
+  70% {
+    transform: translateY(-10px) rotateX(1080deg) rotateY(-540deg) rotateZ(7deg);
+  }
+  88% {
+    transform: translateY(-2px) rotateX(1260deg) rotateY(-630deg) rotateZ(2deg);
+  }
+  100% {
+    transform: translateY(0) rotateX(1440deg) rotateY(-720deg) rotateZ(0deg);
+  }
+}
+
+@keyframes coinShadow {
+  0% {
+    opacity: 0.5;
+    filter: blur(2px);
+  }
+  45% {
+    opacity: 0.2;
+    filter: blur(4px);
+  }
+  85% {
+    opacity: 0.45;
+    filter: blur(2.5px);
+  }
+  100% {
+    opacity: 0.5;
+    filter: blur(2px);
+  }
+}
+
+/* Print styling */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  header, footer, button, nav, select, input {
+    display: none !important;
+  }
+  #print-area {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background-color: transparent !important;
+  }
+}

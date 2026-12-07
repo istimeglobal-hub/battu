@@ -1,0 +1,7 @@
+{
+  "name": "Bát Tự Chính Tông - Tử Bình & Kinh Dịch Toàn Thư",
+  "description": "Nền tảng tra cứu, lập lá số Bát Tự Tử Bình chính tông, 11 chuyên đề luận giải chuyên sâu, tra cứu lịch vạn niên hoàng đạo và gieo quẻ Kinh Dịch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
